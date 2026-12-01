@@ -6,7 +6,7 @@ terlarutnya di LCD — kalau oksigen di bawah batas aman ikan, buzzer berbunyi,
 LED merah menyala, dan relay menghidupkan aerator sendiri sampai oksigen
 kembali aman.
 
-> 🎥 **Video demo (YouTube Shorts):** link menyusul setelah upload
+> 🎥 **Video demo (YouTube Shorts):** https://youtube.com/shorts/gsnblp91H6I
 
 ## Cara kerja
 
