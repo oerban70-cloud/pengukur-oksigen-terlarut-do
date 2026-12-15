@@ -1,3 +1,8 @@
+/*
+ * Video YouTube (Short): https://youtube.com/shorts/gsnblp91H6I
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
 // PengukurOksigenTerlarutDo — Pengukur oksigen terlarut air akuarium
 // (ESP32 + sensor DO DFRobot SEN0237-A + LCD I2C + buzzer + relay aerator)
 // ---------------------------------------------------------------------------
